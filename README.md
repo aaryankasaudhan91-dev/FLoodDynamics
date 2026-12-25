@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="FloodGuard: Simulates Mumbai floods and finds a dry route for ambulances." width="100%" />
+</p>
+
 # FloodGuard — Urban Flood Nowcasting & Safe Navigation Engine
 
 FloodGuard is an urban flood projection and emergency routing engine built for South-Central Mumbai (Dadar, Hindmata, and Parel). During intense monsoon events, low-lying street depressions submerge rapidly, cutting off critical ambulance access to hospitals like KEM and Wadia. FloodGuard integrates real-time hydrometric and meteorological telemetry with a hydraulic runoff solver and safe route planner to guide ambulances and rescue teams around flooded corridors.
